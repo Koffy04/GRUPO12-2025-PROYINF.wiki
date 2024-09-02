@@ -1,4 +1,4 @@
-# Objetivo y Criterio de Éxito
+# Objetivo
 Según el Cliente se desea automatizar la creación de boletines de agricultura, que contienen un resumen de las noticias relevantes en el mundo agrícola con respecto a una temática, temáticas que están basadas en los 3 pilares fundamentales del gobierno actual.
 Problemática:
 Sabiendo que estos informes tienen una estructura a seguir, además del diseño, tienen un apartado y secciones, junto con un índice, esto sumado a un trabajo que se tiene que realizar por personas y la cantidad de información que reciben, junto con la clasificación de estas, resulta en un trabajo extenso y con boletines con gran diferencia de tiempo entre cada uno.
