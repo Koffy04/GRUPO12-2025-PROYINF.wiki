@@ -1,5 +1,7 @@
 # Objetivo
-Según el Cliente se desea automatizar la creación de boletines de agricultura, que contienen un resumen de las noticias relevantes en el mundo agrícola con respecto a una temática, temáticas que están basadas en los 3 pilares fundamentales del gobierno actual.
+El objetivo de este proyecto es automatizar la creación de boletines de agricultura, por lo que será necesario integrar una IA y entrenarla  para que sea capaz de reconocer las temáticas de las noticias, temáticas que están basadas en los 3 pilares fundamentales del gobierno actual, que la IA también pueda recopilar noticias a partir de un filtro y finalmente entregar estos boletines al usuario que leerán estos boletines.
+
+Y así poder reducir el esfuerzo que conlleva la creación de estos boletines, y entregar boletines de buena calidad a los usuarios
 ## Problemática:
 Sabiendo que estos informes tienen una estructura a seguir, además del diseño, tienen un apartado y secciones, junto con un índice, esto sumado a un trabajo que se tiene que realizar por personas y la cantidad de información que reciben, junto con la clasificación de estas, resulta en un trabajo extenso y con boletines con gran diferencia de tiempo entre cada uno.
 ## Solución y Criterio de Éxito.
