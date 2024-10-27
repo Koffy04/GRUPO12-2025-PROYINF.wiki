@@ -3,3 +3,7 @@ Para este hito realizamos el front y el back por separado, por una parte, está 
 [Código Django](https://github.com/Koffy04/GRUPO1-2024-PROYINF/tree/393a16c12fce34f8ea2d02c05dc306dac42a4193/codigo/django)
 
 Y, por otra parte, el código del **frontend** que es el siguiente:
+
+
+
+Para este hito se realizó la página pensando en la [H.U. 2](https://github.com/Koffy04/GRUPO1-2024-PROYINF/issues/2) y [H.U. 3](https://github.com/Koffy04/GRUPO1-2024-PROYINF/issues/3) ,Para adaptar nuestra web a estos hemos creado un menú de búsquedas, en el cual puedes buscar por región, por palabra clave o por tópico. Con esto podemos conseguir lo planteado por las H.U. para la 2, puede filtrar por cambio climático y así leer el boletín de esta temática creado por la IA, y por el lado de la HU 3, la funcionalidad de búsqueda por región permite a los distribuidores de boletines hacerla más accesible para cada área geográfica específica.
