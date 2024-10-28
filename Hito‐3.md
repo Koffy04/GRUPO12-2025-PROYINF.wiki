@@ -11,3 +11,4 @@ Se realizó la página pensando en la [H.U. 2](https://github.com/Koffy04/GRUPO1
 ![image](https://github.com/user-attachments/assets/3ae22caf-8674-439c-97ca-16b7c0b59e49)
 ![image](https://github.com/user-attachments/assets/5bf27ff2-3f59-440b-98ef-a07776a31535)
 ![image](https://github.com/user-attachments/assets/83f283b5-57c6-4ea9-bd5f-597809eb3fa6)
+![image](https://github.com/user-attachments/assets/15346ad4-f96b-4fa5-b225-929d50570d31)
