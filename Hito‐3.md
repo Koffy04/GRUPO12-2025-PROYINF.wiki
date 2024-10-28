@@ -4,7 +4,7 @@ Para este hito realizamos el front y el back por separado, por una parte, está 
 
 Y, por otra parte, el código del **frontend** que es el siguiente:
 
-[Código Front-end]()
+[Código Front-end](https://github.com/Koffy04/GRUPO1-2024-PROYINF/tree/main/codigo/frontend)
 
 Se realizó la página pensando en la [H.U. 2](https://github.com/Koffy04/GRUPO1-2024-PROYINF/issues/2) y [H.U. 3](https://github.com/Koffy04/GRUPO1-2024-PROYINF/issues/3), Para adaptar nuestra web a estos hemos creado un menú de búsquedas, en el cual puedes buscar por región, por palabra clave o por tópico. Con esto podemos conseguir lo planteado por las H.U. para la 2, puede filtrar por cambio climático y así leer el boletín de esta temática creado por la IA, y por el lado de la HU 3, la funcionalidad de búsqueda por región permite a los distribuidores de boletines hacerla más accesible para cada área geográfica específica.
 ![image](https://github.com/user-attachments/assets/3ae22caf-8674-439c-97ca-16b7c0b59e49)
