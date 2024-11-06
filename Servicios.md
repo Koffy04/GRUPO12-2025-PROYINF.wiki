@@ -1,2 +1,6 @@
-# Google Maps API
+# LocationIQ API
 En base a la Historia de Usuario 1, donde el usuario busca por un un filtro en especifico en este caso de localización, y una buena implementación para esto es mostrarle directamente los boletines que pertenecen o están etiquetados en su ubicación, para esto nosotros ocuparemos una API de LocationIQ que a partir de la ubicación del usuario, traduce la longitud y latitud de su ubicación y nos indica la ciudad y región, para que así le muestre directamente los boletines por su región, esto también siendo implementado en el apartado "En tu zona" 
+## Llamado de la API
+El uso que le dimos a la api, fue de a partir una longitud y latitud correspondientes a la ubicación de conexión del usuario que obtenemos mediante el navegador web, llamar a la API con un método GET, un ejemplo de URL sería _https://us1.locationiq.com/v1/reverse?key=YOUR_ACCESS_TOKEN&lat=48.8584&lon=2.2945&format=json_ 
+## Análisis de Resultado
+Con la respuesta que nos da la API, tenemos distintos parámetros que nos ofrece LocationIQ, siendo el mas importante "address", desde este parámetro podemos acceder a información como calle, comuna, ciudad, código postal, país, código de país y el más importante región. Así es como mediante el parámetro respuesta.adress.state, obtenemos exactamente la región desde la cual se conectó el usuario, para así ofrecerle una búsqueda específica para su localidad.
