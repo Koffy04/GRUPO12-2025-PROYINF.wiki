@@ -7,4 +7,4 @@ Con la respuesta que nos da la API, tenemos distintos parámetros que nos ofrece
 ## Avance de implementación
 Como implementación buscamos que cuando se presione el botón "Buscar en mi zona" en la página "Boletines", se realice una búsqueda con el filtro de la región entregada por la ubicación aplicado, por ahora lo que conseguimos fue crear la función en JS que muestre por consola (console.log()) la región identificada y conseguir el id de esa región que más adelante podremos usar en los filtros. 
 
-### Para ver el avance en video en la pagina haga [click aqui](https://youtu.be/Xj3PcVqwM3c)
+### Para ver el avance en video de la pagina haga [click aqui](https://youtu.be/Xj3PcVqwM3c)
