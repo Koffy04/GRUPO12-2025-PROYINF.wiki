@@ -6,3 +6,5 @@ El uso que le dimos a la api, fue de a partir una longitud y latitud correspondi
 Con la respuesta que nos da la API, tenemos distintos parámetros que nos ofrece LocationIQ, siendo el mas importante "address", desde este parámetro podemos acceder a información como calle, comuna, ciudad, código postal, país, código de país y el más importante región. Así es como mediante el parámetro respuesta.adress.state, obtenemos exactamente la región desde la cual se conectó el usuario, para así ofrecerle una búsqueda específica para su localidad.
 ## Avance de implementación
 Como implementación buscamos que cuando se presione el botón "Buscar en mi zona" en la página "Boletines", se realice una búsqueda con el filtro de la región entregada por la ubicación aplicado, por ahora lo que conseguimos fue crear la función en JS que muestre por consola (console.log()) la región identificada y conseguir el id de esa región que más adelante podremos usar en los filtros. 
+
+### Para ver el avance en video en la pagina haga [click aqui](https://youtu.be/Xj3PcVqwM3c)
