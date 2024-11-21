@@ -6,4 +6,4 @@ A continuación les presentamos los hitos:
 #### [Hito-2](https://github.com/Koffy04/GRUPO1-2024-PROYINF/issues)
 #### [Hito-3](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Hito%E2%80%903)
 #### [Hito-4](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Servicios)
-#### [Hito-5](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Servicios)
+#### [Hito-5](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Hito%E2%80%905)
