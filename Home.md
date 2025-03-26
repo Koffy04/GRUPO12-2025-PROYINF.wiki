@@ -1,4 +1,4 @@
-## Wiki Grupo 1
+## Wiki Análisis de Software Grupo 1
 
 A continuación les presentamos los hitos:
 
@@ -7,3 +7,7 @@ A continuación les presentamos los hitos:
 #### [Hito-3](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Hito%E2%80%903)
 #### [Hito-4](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Servicios)
 #### [Hito-5](https://github.com/Koffy04/GRUPO1-2024-PROYINF/wiki/Hito%E2%80%905)
+
+## Wiki Ingeniería de Software Grupo 12
+
+A continuación les presentamos los hitos:
