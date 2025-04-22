@@ -13,4 +13,6 @@ Nuestros nuevos objetivos a realizar en este trabajo son los siguientes:
 
 ## Criterio de éxito
 Nuestro criterio de éxito es lograr satisfacer las Historias de Usuarios creadas por estos nuevos objetivos.
+
+# Diagrama de contexto
 ![image](https://github.com/user-attachments/assets/d51540a7-0799-45fa-91cb-bf62a44532e7)
