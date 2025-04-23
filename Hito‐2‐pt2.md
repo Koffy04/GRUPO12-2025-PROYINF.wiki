@@ -1,15 +1,23 @@
 # Requerimientos
 ## Objetivos
 Nuestros nuevos objetivos a realizar en este trabajo son los siguientes: 
-- **Interfaz intuitiva**: Diseñar una interfaz fácil de usar, incluso para usuarios con poca experiencia técnica.
 
-- **Notificaciones internas**: Enviar alertas a los usuarios sobre plazos de publicación o actualizaciones importantes.
-
-- **Roles y permisos**: Definir roles de usuario (administrador, editor, lector) con diferentes niveles de acceso.
-
+4\. **Publicación y Distribución**
+- **Publicación en la web**: Generar automáticamente una página web o sección del sitio web con el boletín.
+- **Exportación en diferentes formatos**: Permitir la exportación del boletín en formatos como PDF, HTML, o correo electrónico.
+- **Integración con redes sociales**: Facilitar la publicación del boletín en redes sociales (Facebook, Twitter, LinkedIn, etc.).
+- **Envío por correo electrónico**: Incluir una funcionalidad para enviar el boletín a una lista de distribución de correos.
 - **Historial de boletines**: Mantener un registro de boletines anteriores para consulta y reutilización.
 
-- **Integración con redes sociales**: Facilitar la publicación del boletín en redes sociales (Facebook, Twitter, LinkedIn, etc.).
+
+5\. **Gestión de Usuarios** 
+- **Roles y permisos**: Definir roles de usuario (administrador, editor, lector) con diferentes niveles de acceso.
+- **Colaboración del equipo**: Permitir que varios usuarios trabajen en la creación de un boletín de forma colaborativa.
+- **Historial de boletines**: Mantener un registro de boletines anteriores para consulta y reutilización.
+
+
+
+
 
 ## Criterio de éxito
 Nuestro criterio de éxito es lograr satisfacer las Historias de Usuarios creadas por estos nuevos objetivos.
