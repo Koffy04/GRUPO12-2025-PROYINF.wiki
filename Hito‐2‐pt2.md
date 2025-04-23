@@ -27,3 +27,18 @@ Nuestro criterio de éxito es lograr satisfacer las Historias de Usuarios creada
 
 # Modelo de Dominio
 ![image](https://github.com/user-attachments/assets/8b87b59a-1448-4b60-897e-088b0384fbba)
+
+# Esfuerzo
+Como guía para sistematizar los niveles de esfuerzo utilizamos la siguiente tabla:
+
+![image](https://github.com/user-attachments/assets/d7984e8d-31db-4dea-8286-80e7b43aa029)
+
+### [HU004](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/5) : Consideramos un nivel de esfuerzo de 5, si bien la implementación de interfaces son simples, no es una tarea que se haga una sola vez, por lo que a medida que añadamos funcionalidades a la página tendremos que trabajar constantemente en interfaces.
+
+### [HU005](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/6) : Consideramos un nivel de esfuerzo de 8, de momento la subida de boletines contempla solo un archivo .pdf, por lo que tendríamos que cambiar a un formato que sea editable por lo que implica un mayor tiempo en desarrollo.
+
+### [HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 13, no hemos desarrollado funciones donde haya trabajo colaborativo en django, por lo que desconocemos que tan compatible es el framework ante funciones de ese tipo, por lo que consideramos un tiempo de un mes para poder informarnos e implementar la funcionalidad.
+
+### [HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 5 ya que antes de implementar el envío de un correo al usuario, debemos implementar la creación del usuario junto a la vinculación de un correo.
+
+### [HU008](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/9) : Consideramos un nivel de esfuerzo de 5 la tarea suena a utilizar una api, pero de momento no hemos investigado como hacerlo, por lo que estimamos unos pocos días para su implementación.
