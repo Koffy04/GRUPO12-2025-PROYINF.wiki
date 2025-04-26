@@ -33,16 +33,18 @@ Como guía para sistematizar los niveles de esfuerzo utilizamos la siguiente tab
 
 ![image](https://github.com/user-attachments/assets/d7984e8d-31db-4dea-8286-80e7b43aa029)
 
-### [HU004](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/5) : Consideramos un nivel de esfuerzo de 5, si bien la implementación de interfaces son simples, no es una tarea que se haga una sola vez, por lo que a medida que añadamos funcionalidades a la página tendremos que trabajar constantemente en interfaces.
+# Historias de Usuario
 
-### [HU005](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/6) : Consideramos un nivel de esfuerzo de 8, de momento la subida de boletines contempla solo un archivo .pdf, por lo que tendríamos que cambiar a un formato que sea editable por lo que implica un mayor tiempo en desarrollo.
+[HU004](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/5) : Consideramos un nivel de esfuerzo de 5, si bien la implementación de interfaces son simples, no es una tarea que se haga una sola vez, por lo que a medida que añadamos funcionalidades a la página tendremos que trabajar constantemente en interfaces.
 
-### [HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 13, no hemos desarrollado funciones donde haya trabajo colaborativo en django, por lo que desconocemos que tan compatible es el framework ante funciones de ese tipo, por lo que consideramos un tiempo de un mes para poder informarnos e implementar la funcionalidad.
+[HU005](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/6) : Consideramos un nivel de esfuerzo de 8, de momento la subida de boletines contempla solo un archivo .pdf, por lo que tendríamos que cambiar a un formato que sea editable por lo que implica un mayor tiempo en desarrollo.
 
-### [HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 5 ya que antes de implementar el envío de un correo al usuario, debemos implementar la creación del usuario junto a la vinculación de un correo.
+[HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 13, no hemos desarrollado funciones donde haya trabajo colaborativo en django, por lo que desconocemos que tan compatible es el framework ante funciones de ese tipo, por lo que consideramos un tiempo de un mes para poder informarnos e implementar la funcionalidad.
+
+[HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 5 ya que antes de implementar el envío de un correo al usuario, debemos implementar la creación del usuario junto a la vinculación de un correo.
 Esta historia de usuario se dividio en 3 para poder alcanzar a cumplir los objetivos y criterios de aceptación, primer paso suscribirse, 2do paso desuscribirse, 3er paso recibir los correos electronicos con los pdfs subidos.
- # [SUBHU007-1](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/10) 
- # [SUBHU007-2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/11) 
- # [SUBHU007-3](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/12)
+- [SUBHU007-1](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/10) 
+- [SUBHU007-2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/11) 
+- [SUBHU007-3](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/12)
 PD: Mas adelante reharemos esta historia de usuario para adaptarla al uso de manejo de cuentas siendo esta HU vinculada fuertemente a la HU 8. Por ahora la desuscripción es manual por lo que aun no esta completado ese requisito.
-### [HU008](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/9) : Consideramos un nivel de esfuerzo de 5 la tarea suena a utilizar una api, pero de momento no hemos investigado como hacerlo, por lo que estimamos unos pocos días para su implementación.
+[HU008](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/9) : Consideramos un nivel de esfuerzo de 5 la tarea suena a utilizar una api, pero de momento no hemos investigado como hacerlo, por lo que estimamos unos pocos días para su implementación.
