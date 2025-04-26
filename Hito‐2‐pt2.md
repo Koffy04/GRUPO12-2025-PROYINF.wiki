@@ -40,7 +40,9 @@ Como guía para sistematizar los niveles de esfuerzo utilizamos la siguiente tab
 ### [HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 13, no hemos desarrollado funciones donde haya trabajo colaborativo en django, por lo que desconocemos que tan compatible es el framework ante funciones de ese tipo, por lo que consideramos un tiempo de un mes para poder informarnos e implementar la funcionalidad.
 
 ### [HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 5 ya que antes de implementar el envío de un correo al usuario, debemos implementar la creación del usuario junto a la vinculación de un correo.
- # [SUBHU007-1](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/10)
+Esta historia de usuario se dividio en 3 para poder alcanzar a cumplir los objetivos y criterios de aceptación, primer paso suscribirse, 2do paso desuscribirse, 3er paso recibir los correos electronicos con los pdfs subidos.
+ # [SUBHU007-1](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/10) 
  # [SUBHU007-2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/11) 
- # [SUBHU007-3](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/12) 
+ # [SUBHU007-3](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/12)
+PD: Mas adelante reharemos esta historia de usuario para adaptarla al uso de manejo de cuentas siendo esta HU vinculada fuertemente a la HU 8.
 ### [HU008](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/9) : Consideramos un nivel de esfuerzo de 5 la tarea suena a utilizar una api, pero de momento no hemos investigado como hacerlo, por lo que estimamos unos pocos días para su implementación.
