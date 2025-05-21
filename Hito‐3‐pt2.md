@@ -2,15 +2,13 @@ Se desarrollan las HU 5 y HU 6, avanzando a nivel de código. Se implementa el r
 
 Se eligieron dos endpoints (servicios API) que están activos y funcionan correctamente para la aplicación:
 
-Allauth:
- - Permite el inicio de sesión y registro mediante Google u otras aplicaciones externas.
+Allauth: Permite el inicio de sesión y registro mediante Google u otras aplicaciones externas.
 
   - Se probó un caso con una cuenta válida, verificando que el acceso se realiza correctamente.
 
   - Se probó un caso con una cuenta inválida o inexistente, confirmando que el sistema rechaza el acceso exitosamente.
 
-ConvertAPI:
- - Convierte archivos PDF en documentos Word.
+ConvertAPI: Convierte archivos PDF en documentos Word.
 
   - Se probó un caso en que se entrega un archivo PDF válido, y la conversión a Word se realiza con éxito.
 
