@@ -28,4 +28,5 @@ El trabajo realizado fue el siguiente:
 - HU 5 : Crear html especifico por cada boletin; Se añadió la forma de visualizar el boletin, y se implementó la previsualización sin descarga; 6 horas
 - HU 5 : Exportación en múltiples formatos; Se implementó la descarga en formato pdf y .docs (word) de los boletines usando una ApiConvert; 4 horas
 - general : Testeo; Se testearon las apis utilizadas con unittest; 4 horas.
+
 Para mas detalle acceder [Registro de Trabajo](https://github.com/Koffy04/GRUPO12-2025-PROYINF/blob/main/RegistroTrabajo.xlsx)
