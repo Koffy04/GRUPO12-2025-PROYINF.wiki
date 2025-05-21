@@ -17,4 +17,4 @@ ConvertAPI: Convierte archivos PDF en documentos Word.
   - Se probó un caso en que el archivo PDF no es entregado correctamente o es inválido, verificando que no se logra realizar la conversión y se maneja el error adecuadamente.
      - aquí se encuentran los [casos de prueba](https://github.com/Koffy04/GRUPO12-2025-PROYINF/blob/main/PROYECTO/OPIA/tests.py)
 
-- [Registro de Trabajo](https://github.com/Koffy04/GRUPO12-2025-PROYINF/blob/main/RegistroTrabajo.xlsx)
+[Registro de Trabajo](https://github.com/Koffy04/GRUPO12-2025-PROYINF/blob/main/RegistroTrabajo.xlsx)
