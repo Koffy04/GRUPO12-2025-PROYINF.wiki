@@ -41,3 +41,10 @@ Sin pruebas adecuadas de versiones previas, es difícil garantizar plena compati
 - Consultas optimizadas implica código más complejo. El testeo seria con big datas, por lo que es complejo simularlo
 ### Riesgo
 A medida que crece el número de usuarios o el tamaño de los boletines, la latencia puede aumentar si no se escalan los recursos adecuadamente.
+
+
+# Reiteración 
+
+## HU Reiterada:  HU006
+
+Cumplimos con los criterios de aceptación, y en base a las pruebas realizadas en el Hito 3 consideramos que el login con gmail podía generar confusiones y un sentimiento de lentitud, ya que redireccionaba a una pagina intermedia que tenía una interfaz poco clara, por lo que buscamos maneras de arreglar este problema y para agilizar y simplificar el inicio de sesión elegimos eliminar esta pagina intermedia y redireccionar directamente a Gmail. Este trabajo nos tomó aproximadamente dos horas, pues intentamos en un comienzo mejorar está interfaz intermediaria, pero al involucrar tanto cambio de plantilla cambiamos a eliminarla.
