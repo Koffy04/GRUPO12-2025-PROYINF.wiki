@@ -48,3 +48,7 @@ A medida que crece el número de usuarios o el tamaño de los boletines, la late
 ## HU Reiterada:  HU006
 
 Cumplimos con los criterios de aceptación, y en base a las pruebas realizadas en el Hito 3 consideramos que el login con gmail podía generar confusiones y un sentimiento de lentitud, ya que redireccionaba a una pagina intermedia que tenía una interfaz poco clara, por lo que buscamos maneras de arreglar este problema y para agilizar y simplificar el inicio de sesión elegimos eliminar esta pagina intermedia y redireccionar directamente a Gmail. Este trabajo nos tomó aproximadamente dos horas, pues intentamos en un comienzo mejorar está interfaz intermediaria, pero al involucrar tanto cambio de plantilla cambiamos a eliminarla.
+
+## HU005:
+ 
+Al revisar las funciones que abarcan la HU005 consideramos que se encuentra en un estado saludable para el funcionamiento del software, por lo que decidimos que no era necesario reiterar sobre esta HU.
