@@ -15,3 +15,4 @@ A continuación les presentamos los hitos:
 #### [Hito-2-pt2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/wiki/Hito‐2‐pt2)
 #### [Hito-3-pt2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/wiki/Hito‐3‐pt2)
 #### [Hito-4-pt2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/wiki/Hito%E2%80%904%E2%80%90pt2)
+#### [Hito-5-pt2](https://github.com/Koffy04/GRUPO12-2025-PROYINF/wiki/Hito-5-pt2)
