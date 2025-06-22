@@ -12,3 +12,4 @@ Este issue describe que dentro del código test hay un error, el error es que se
 ![image](https://github.com/user-attachments/assets/f0a06c10-c41e-4c13-afab-9aeec9442da8)
 
 
+![image](https://github.com/user-attachments/assets/a7b534ba-1e50-4e07-80df-79391e6aa16e)
