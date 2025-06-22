@@ -13,3 +13,11 @@ Este issue describe que dentro del código test hay un error, el error es que se
 
 Aquí la solución.
 ![image](https://github.com/user-attachments/assets/a7b534ba-1e50-4e07-80df-79391e6aa16e)
+
+# Re-estimación de HU
+
+Como guía para sistematizar los niveles de esfuerzo utilizamos la siguiente tabla:
+
+![image](https://github.com/user-attachments/assets/d7984e8d-31db-4dea-8286-80e7b43aa029)
+
+Cabe aclarar que nosotros tuvimos que rehacer las HU aproximadamente 3 veces cada una desde que realizamos la primera estimacion, asi que algunas cosas podrian estar con cambios mas grandes/chicos.
