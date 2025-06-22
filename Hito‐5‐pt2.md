@@ -23,13 +23,13 @@ Como guía para sistematizar los niveles de esfuerzo utilizamos la siguiente tab
 
 ![image](https://github.com/user-attachments/assets/d7984e8d-31db-4dea-8286-80e7b43aa029)
 
-Cabe aclarar que nosotros tuvimos que rehacer las HU aproximadamente 3 veces cada una desde que realizamos la primera estimacion, asi que algunas cosas podrian estar con cambios mas grandes/chicos.
+Cabe aclarar que nosotros tuvimos que rehacer las HU aproximadamente 3 veces cada una desde que realizamos la primera estimación, así que algunas cosas podrían estar con cambios mas grandes/chicos.
 
-[HU004](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/5) : Creemos que el esfuerzo se mantiene en SP 5 debido a que no conocemos una implementación exacta de facebook, y el trabajo en este semestre también incluyo una api de facebook la cual no se logro implementar debido a problemas con términos, privacidad de los datos, considerando este trabajo tomaría varios días poder ejecutar esta HU.
+[HU004](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/5) : Creemos que el esfuerzo se mantiene en SP 5 debido a que no conocemos una implementación exacta de facebook, y el trabajo en este semestre también incluyo una api de facebook la cual no se logro implementar debido a problemas con términos, privacidad de los datos, considerando este trabajo tomaría varios días poder ejecutar esta HU. La precisión es alta respecto a la HU anterior
 
-[HU005](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/6) : Consideramos un nivel de esfuerzo de 8, de momento la subida de boletines contempla solo un archivo .pdf, por lo que tendríamos que cambiar a un formato que sea editable por lo que implica un mayor tiempo en desarrollo.
+[HU005](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/6) : Consideramos un nivel de esfuerzo de 2, ya que cuando lo logramos realizar nos tomo un par de horas realizarlo, en realidad fue desconocimiento el sobreestimar ya que lo logramos con efectividad. la precisión de esto es alta, la precisión de la anterior HU fue nula o muy baja.
 
-[HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 13, no hemos desarrollado funciones donde haya trabajo colaborativo en django, por lo que desconocemos que tan compatible es el framework ante funciones de ese tipo, por lo que consideramos un tiempo de un mes para poder informarnos e implementar la funcionalidad.
+[HU006](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/7) : Consideramos un nivel de esfuerzo de 5, ocurre lo mismo que en la HU numero 5, por mero desconocimiento del trabajo a realizar creíamos que nos tomaría mas tiempo del que debería para poder realizar esta HU y cuando lo realizamos nos tomo ese tiempo, así que esta precisión también es alta, en cambio la HU anterior sobreestimamos y la precision fue muy baja.
 
 [HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 5 ya que antes de implementar el envío de un correo al usuario, debemos implementar la creación del usuario junto a la vinculación de un correo.
 Esta historia de usuario se dividio en 3 para poder alcanzar a cumplir los objetivos y criterios de aceptación, primer paso suscribirse, 2do paso desuscribirse, 3er paso recibir los correos electronicos con los pdfs subidos.
