@@ -5,6 +5,9 @@ El issue describe que dentro del archivo [settings.py](https://github.com/Koffy0
 ![image](https://github.com/user-attachments/assets/29d8c9d6-290d-442a-84db-f12b72b3e39f)
 ![image](https://github.com/user-attachments/assets/02bab267-45e0-4f7b-aa6b-4f41d2bcfd7e)
 
+Aquí el cambio, se utiliza este nuevo archivo local".env" para guardar las contraseñas y no subirlas al github, para que no se utilicen para malas practicas. 
+![image](https://github.com/user-attachments/assets/d329ea84-3288-4e8d-bc13-0319d6aae77f)
+
 ## 2
 El segundo issue posee la misma relevancia que el anterior.
 Este issue describe que dentro del código test hay un error, el error es que se nombra un atributo por otro nombre, este caso "user" en vez de "User" para poder solucionarlo es seguir con la recomendación que nos da SonarQube.
