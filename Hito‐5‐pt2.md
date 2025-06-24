@@ -34,3 +34,17 @@ Cabe aclarar que nosotros tuvimos que rehacer las HU aproximadamente 3 veces cad
 [HU007](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/8) : Consideramos un nivel de esfuerzo de 3, respecto a la anterior HU esta precisión es mas alta, debido al trabajo realizado durante este semestre, la gran complejidad de poder realizar esta HU es el quitar y dar permisos a cosas que ya están integradas en la pagina, entonces eso nos podría tomar un día en realizar. 
 
 [HU008](https://github.com/Koffy04/GRUPO12-2025-PROYINF/issues/9) : Consideramos un nivel de esfuerzo de 8, el problema de la HU no reside en los filtros, ya que es algo que tenemos implementado de este semestre, el problema reside en como dejamos la pagina después de implementar los filtros, adicionalmente realizar una buena búsqueda de análisis de datos y probablemente buscar alguna IA que pueda resumir nuestro trabajo tomaría mucho tiempo, si le dedicamos una semana entera es lograble esta HU, por lo que esta precisión es mas certera que la estimacion de la HU anterior.
+
+# JMeter
+
+## Testeo de Carga en Página Principal (Realizado)
+
+Con este testeo buscamos ver si nuestra página resiste un tráfico de usuarios alto, ya que necesitamos saber si el cargar los boletines disponibles para cada usuario representa un problema para los tiempos de respuesta.
+
+## Testeo de Login Gmail
+
+Acá nos interesa ver si AllAuth resiste en nuestro login muchas solicitudes simultaneas, para este test es necesario simular un Token 'ya generado', pues Google cuenta con una validación que previene el uso de hilos por parte de Jmeter (pues son considerados como bots).
+
+## Testeo de Geolocalización
+
+Una característica importante para la búsqueda de Boletines es la ubicación del lector, entonces con esta prueba buscamos verificar si el aumento en la cantidad de usuarios accediendo simultáneamente aumentará los tiempos de respuesta de cada solicitud.
