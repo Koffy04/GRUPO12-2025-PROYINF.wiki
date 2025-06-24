@@ -40,6 +40,9 @@ Cabe aclarar que nosotros tuvimos que rehacer las HU aproximadamente 3 veces cad
 ## Testeo de Carga en Página Principal (Realizado)
 
 Con este testeo buscamos ver si nuestra página resiste un tráfico de usuarios alto, ya que necesitamos saber si el cargar los boletines disponibles para cada usuario representa un problema para los tiempos de respuesta.
+![](https://github.com/Koffy04/GRUPO12-2025-PROYINF/blob/main/Loadtest/Response%20Time%20Graph.png)
+
+Para el test se probó con 1000 hebras durante 60 segundos, y los resultados se mantienen entre 70 y 90 milisegundos, lo cual es un tiempo bastante bueno, por lo que podemos decir que la página se mantiene estable contra el tráfico de usuarios.
 
 ## Testeo de Login Gmail
 
