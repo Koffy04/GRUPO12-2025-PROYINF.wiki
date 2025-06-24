@@ -43,7 +43,7 @@ Con este testeo buscamos ver si nuestra página resiste un tráfico de usuarios 
 
 ## Testeo de Login Gmail
 
-Acá nos interesa ver si AllAuth resiste en nuestro login muchas solicitudes simultaneas, para este test es necesario simular un Token 'ya generado', pues Google cuenta con una validación que previene el uso de hilos por parte de Jmeter (pues son considerados como bots).
+Acá nos interesa ver si AllAuth resiste en nuestro login muchas solicitudes simultaneas, para este test es necesario simular un Token `ya generado`, pues Google cuenta con una validación que previene el uso de hilos por parte de Jmeter (pues son considerados como bots).
 
 ## Testeo de Geolocalización
 
